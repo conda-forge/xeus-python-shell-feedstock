@@ -1,5 +1,5 @@
 {% set name = "xeus-python-shell" %}
-{% set version = "0.8.1" %}
+{% set version = "0.9.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/jupyter-xeus/xeus-python-shell/archive/refs/tags/{{ version }}.tar.gz
-  sha256: 114bfac1146bfd03bc06ae01e9bcd2bdb185b4607e9ff58cd4b6a71dc2a64571
+  sha256: 1592a988da3f1d1a70c48df77c228fd2273e65e57803a0eaf9f80daab94bf37c
 
 build:
   noarch: python
