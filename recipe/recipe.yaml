@@ -1,6 +1,6 @@
 context:
   name: xeus-python-shell
-  version: "0.9.0"
+  version: "0.9.1"
 
 recipe:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ recipe:
 
 source:
   url: https://github.com/jupyter-xeus/xeus-python-shell/archive/refs/tags/${{ version }}.tar.gz
-  sha256: 1592a988da3f1d1a70c48df77c228fd2273e65e57803a0eaf9f80daab94bf37c
+  sha256: f51a019b199dc1f13c87b9d4fe194d40b76039d681ac4f7948d4334700fb4c61
 
 build:
   number: 0
@@ -51,7 +51,7 @@ outputs:
       - python:
           imports:
             - xeus_python_shell
-          python_version: 
+          python_version:
             - ${{ python_min }}.*
             - "*"
 
